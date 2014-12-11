@@ -18,4 +18,4 @@ To check if jetty is working properly:
 
 1. Browse to localhost:8986/solr/.  You should see three cores running, called development, test, and drupal.
 2. Browse to localhost:8986/fedora/ and ensure you see something other than a blank page or an error message.
-3. Browse to localhost:8986/exist/ and ensure you see something other than a blank page or an error message. 
+3. Browse to localhost:8986/exist/apps/dashboard/ and ensure you see something other than a blank page or an error message. 
