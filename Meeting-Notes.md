@@ -16,6 +16,7 @@ Will's next steps:
 We all agreed that there needs to be coordination between TAPAS team members working on/with Drupal. Julia will email the Drupal-oriented team members and Will will follow up with instructions/best practices/foundational information about working with Drupal.
 
 # December 11, 2014
+
 New RELS-EXT relationships for TAPAS:
 * all have drs:isPartOf
   * Collections
