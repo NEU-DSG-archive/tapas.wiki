@@ -1,4 +1,4 @@
-December 18, 2014
+# December 18, 2014
 Julia reviewed the goals of the TAPAS grant:
 1. Build and XML aware repository
 2. Allow users to interact with XML data as XML data, not just a blob of data
