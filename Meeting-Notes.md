@@ -18,7 +18,7 @@ We all agreed that there needs to be coordination between TAPAS team members wor
 # December 11, 2014
 New RELS-EXT relationships for TAPAS:
 * all have drs:isPartOf
-* * Collections
+** Collections
 * Text
 * TEI
 * drs:isTranscriptionFor vs drs:isTranscriptionOf
