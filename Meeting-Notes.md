@@ -14,3 +14,25 @@ Will's next steps:
 * Set up the newly established verbs in Cerberus Core
 
 We all agreed that there needs to be coordination between TAPAS team members working on/with Drupal. Julia will email the Drupal-oriented team members and Will will follow up with instructions/best practices/foundational information about working with Drupal.
+
+# December 11, 2014
+New RELS-EXT relationships for TAPAS:
+* all have drs:isPartOf
+** Collections
+* Text
+* TEI
+* drs:isTranscriptionFor vs drs:isTranscriptionOf
+* JPG
+* drs:isImageFor
+* drs:isPageImageFor
+* drs:hasSequenceFor (for sequencing)
+* Xgraphies (separate out the graphics to anticipate for other projects to leverage the specific ography information)
+* drs:isXographyFor
+* drs:isPersonographyFor
+* drs:isPlaceographyFor
+* drs:isOrgographyFor
+* drs:isBiblographyFor
+* drs:isOtherographyFor
+* ODD
+* drs:isODDfileFor
+* XML
