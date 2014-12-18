@@ -19,7 +19,7 @@ We all agreed that there needs to be coordination between TAPAS team members wor
 New RELS-EXT relationships for TAPAS:
 * all have drs:isPartOf
   * Collections
-* Text
+   * Text
 * TEI
 * drs:isTranscriptionFor vs drs:isTranscriptionOf
 * JPG
