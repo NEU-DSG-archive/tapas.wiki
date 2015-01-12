@@ -1,5 +1,6 @@
 # January 12, 2015
 Ashely:
+
 Exist doesn't handle file metadata well
 Private and public information will be handled (unique identifiers, collection, user created) will be handled by the TPC. Exist will get the TPC, not the original file.
 TPC will need to be updated to include all of that information. Create the TFC as part of the core file creation, not as part of the upload process (it's currently step number two).
@@ -14,6 +15,7 @@ Need to have an a way to communicate with all TAPAS users (Drupal interface? Lis
 Documentation - Ben and team currently use a Google site: https://docs.google.com/document/d/1xC3pOWedlL3UnwtFnUakATNdwVSexPqb5dYDI7Xp-fA/edit?usp=sharing 
 
 Linda Moss
+
 Tasks:
 
 * Revisions/editing for TEI
