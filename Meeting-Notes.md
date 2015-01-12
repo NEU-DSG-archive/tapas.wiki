@@ -15,6 +15,7 @@ Documentation - Ben and team currently use a Google site: https://docs.google.co
 
 Linda Moss
 Tasks:
+
 * Revisions/editing for TEI
 * Can only view the old version of the file, get the file. Can't revert the file. Just tracking all the copies that have existed. Titles are updated to include the revision date (also, "revision" is spelled wrong).
 * Field data needs to gets written to the TFC
@@ -22,7 +23,9 @@ Tasks:
  * "There may be a large part of the code base that doesn't do anything."
 * Cosmetic tweaks
 * Reimplement everything Elliot did to core
+
 Orientation:
+
 * Sketch out all the TAPAS components (Syd is necessary for this)
 * Coordinate with Nathan and Elliot about their work? Including updating Drupal versions (7.3.1 or 7.3.2?)
 * Access to TAPAS/TEI membership
