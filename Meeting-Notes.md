@@ -1,4 +1,4 @@
-# January 12, 2015
+# January 8, 2015
 Ashely:
 
 Exist doesn't handle file metadata well
