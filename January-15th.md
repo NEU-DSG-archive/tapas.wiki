@@ -38,6 +38,8 @@ re-building TAPAS using Hydra and then allowing Drupal to wither: not in the sco
 budgetary implications: coherent, single-page recommendation for architecture
 need for a third full server or whether it can be done through a desktop application
 come back in two weeks (end of January) to look at implications (instead of large VM, two small VMs); tied to need for “skunk works”
+***
+Sarah's Notes:
 
 General TAPAS Review Topics:
 What are the groups and roles for the TAPAS group?
