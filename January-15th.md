@@ -38,3 +38,39 @@ re-building TAPAS using Hydra and then allowing Drupal to wither: not in the sco
 budgetary implications: coherent, single-page recommendation for architecture
 need for a third full server or whether it can be done through a desktop application
 come back in two weeks (end of January) to look at implications (instead of large VM, two small VMs); tied to need for “skunk works”
+
+General TAPAS Review Topics:
+What are the groups and roles for the TAPAS group?
+Systems and where things live? How do they get updated?
+Communication mechanisms
+Project management/issue tracking
+
+Migrating Drupal to Hydra is outside the scope of this grant.
+
+Questions:
+* Drupal: Is there a deployment plan? Production and Development Drupal sites are not in sync. Proposed: need a third for testing work (sandbox)? Need a recommendation for new architecture (move to one large and two small VMs, rather than two large VMs and one small. (Patrick and Julia will need to consider the budget implications.)
+* Where do VMs fit into the workflow? A vagrant instance runs Drupal, hydra, and eXist. This is the Plattr GitHub repository.
+
+TAPAS project broad categories:
+* Fedora/Hydra
+* TEI
+* XQuery/XML DB/eXist
+* User interface
+* Accounts/User Data/People management?
+* Visualizations
+
+What is being transferred between systems (represented in the graph)? Data, metadata, -ographies, etc. Who is working on these things? Who needs to be consulted?
+
+Fedora/Hydra --> Drupal: Drupal upload process to Hydra; bilateral connection; where to generate the TFC and how to tackle that?
+Drupal --> eXist: XQuery; data returned? is the relationship between files the same in Drupal and eXist?
+
+Future Discussions:
+* Deployment architecture and implementing Drupal Features (invite Ernesto). Eli will take a look at how difficult it would be to implement Features (https://www.drupal.org/project/features) in Drupal. 
+* TAPAS Friendly Copy (TFC: TEI amended with TAPAS specific data.)
+ * When is the TFC created? When TEI data is added to Drupal, but the TFC generation might be better done through Fedora. Where the TFC is generated will affect what eXist communicates with.
+ * The original is kept, in addition to the TFC.
+* eXist
+ * How to mediate permissions: should go through Hydra, or should talk directly to eXist? eXist will return XML to Drupal.
+ * How things are "unpacked"?
+ * How will data be manipulated or visualized? Will eXist have to return XML and JSON? Should Drupal be doing the JSON transformation?
+ * eXist needs its own GitHub repository? Figure out where eXist should live in the Library GitHub world.
