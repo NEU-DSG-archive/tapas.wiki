@@ -1,6 +1,6 @@
 # January 15, 2015
 
-Rough notes from Jim; Sarah will edit / revise / expand.
+### Rough notes from Jim; Sarah will edit / revise / expand.
 
 Review / Discussion of roles
 
@@ -41,7 +41,7 @@ budgetary implications: coherent, single-page recommendation for architecture
 need for a third full server or whether it can be done through a desktop application
 come back in two weeks (end of January) to look at implications (instead of large VM, two small VMs); tied to need for “skunk works”
 ***
-Sarah's Notes:
+### Sarah's Notes:
 
 General TAPAS Review Topics:
 What are the groups and roles for the TAPAS group?
@@ -78,6 +78,9 @@ Future Discussions:
  * How things are "unpacked"?
  * How will data be manipulated or visualized? Will eXist have to return XML and JSON? Should Drupal be doing the JSON transformation?
  * eXist needs its own GitHub repository? Figure out where eXist should live in the Library GitHub world.
+
+***
+
 
 # January 8, 2015
 Ashely:
