@@ -80,7 +80,7 @@ Future Discussions:
  * eXist needs its own GitHub repository? Figure out where eXist should live in the Library GitHub world.
 
 ***
-
+![White Board - January 15, 2015](https://raw.githubusercontent.com/sarahjeansweeney/various_files/master/DSG/TAPAS/2015-01-15_02.jpg)
 
 # January 8, 2015
 Ashely:
@@ -163,3 +163,9 @@ New RELS-EXT relationships for TAPAS:
     * ODD
       * drs:isODDfileFor
       * XML
+
+***
+![White Board - December 11, 2014](https://raw.githubusercontent.com/sarahjeansweeney/various_files/master/DSG/TAPAS/2014-12-11_01.jpg)
+
+# December 4, 2014
+![White Board - December 4, 2014](https://raw.githubusercontent.com/sarahjeansweeney/various_files/master/DSG/TAPAS/2014-12-04_01.jpg)
