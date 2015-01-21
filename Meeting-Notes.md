@@ -1,4 +1,4 @@
-# January 15
+# January 15, 2015
 
 Rough notes from Jim; Sarah will edit / revise / expand.
 
