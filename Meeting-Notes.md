@@ -55,10 +55,10 @@ Team Responsibilities (Scott and Julia are represented at all levels)
 * Feature Requests/Issue Tracking
  * TAPAS Generated
    * Git
-    * As assigned (someone will need to handle unassigned issues)
+     * As assigned (someone will need to handle unassigned issues)
  * User Generated
    * Triage
-    * Ben (will get info from users, discussion lists, etc), Julia, ?
+     * Ben (will get info from users, discussion lists, etc), Julia, ?
  * Decision
   * Whole team
 
@@ -71,11 +71,11 @@ Could be solved by server allocation, and redefining of current environments (te
  * Patrick: may integrate selenium (http://www.seleniumhq.org/): Run a test to make sure queries don't fail. Nagios is running to ping all our services, we should make sure Nagios is running for TAPAS.
  * Julia: Need to break this out as a work stream? Need a checklist of things that need to be tested. Brainstorm in another session, then select a point person to organize the future testing.
  * Syd: Develop a work suite of files, some that fail and some that succeed. Test the ability to create and delete users
- * Sarah: What is Wild Apricot
-  * Julia: Wild Apricot is storefront that TEI consortium uses to manage who has access via TEI membership (managed by John Unsworth; Eliot is most knowledgeable about how the API works to connect WA and Drupal)
- * Linda: How do we prioritize feature requests?
-  * Julia: Have a periodic meeting at intervals to look at current requests and prioritize them, so that Ben can communicate back to users what we plan to do. Create a core triage group.
-  * Patrick: For the advisory board? May meet too infrequently for practical purposes.
+* Sarah: What is Wild Apricot
+ * Julia: Wild Apricot is storefront that TEI consortium uses to manage who has access via TEI membership (managed by John Unsworth; Eliot is most knowledgeable about how the API works to connect WA and Drupal)
+* Linda: How do we prioritize feature requests?
+ * Julia: Have a periodic meeting at intervals to look at current requests and prioritize them, so that Ben can communicate back to users what we plan to do. Create a core triage group.
+ * Patrick: For the advisory board? May meet too infrequently for practical purposes.
 
 Hydra Head will be packaged and made available
 
