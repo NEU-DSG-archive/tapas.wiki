@@ -16,17 +16,27 @@
 
 
 # Work Plan
+
 _The work plans on this page give an overview of the TAPAS development work._
 
 More detailed work plans for specific areas:
+* [[General Work Plan|]]
+   > _Overview of major project goals and tasks  
+    * [[-2013|]]  
+    * [[2014 - 2015|]]
+     
 * [[Repository development|]]  
-> _Detailed work plan for repository development_
+   > _Detailed work plan for repository development_
 * [[User interface|]]
 * [[Schemas and stylesheets|]]  
+   * [[Schema|]]  
+   * [[Stylesheets|]] 
+
 * [[Documentation and training|]]
 * [[Outreach, recruiting, and community development|]]
 * [[Project milestones|]]
 
+### General Work Plan
 ### Immediate tasks
 These tasks should be completed by the face-to-face (NEH-funded) meeting at Wheaton on December 5-7, 2012:
 * Interface development for basic ingestion, management, and publication configuration: for review/testing at meeting
