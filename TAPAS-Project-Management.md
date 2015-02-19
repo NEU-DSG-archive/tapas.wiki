@@ -9,17 +9,23 @@
 ## Calendar
 ## Project Updates
 ## Discussion Group
+
+***
+
+***
+
+
 # Work Plan
-The work plans on this page give an overview of the TAPAS development work. 
+_The work plans on this page give an overview of the TAPAS development work. _
 
 More detailed work plans for specific areas:
-* [Repository development]  
+* [[Repository development|]]  
 > _Detailed work plan for repository development_
-* [User interface]
-* [Schemas and stylesheets]  
-* [Documentation and training]
-* [Outreach, recruiting, and community development]
-* [Project milestones]
+* [[User interface|]]
+* [[Schemas and stylesheets|]]  
+* [[Documentation and training|]]
+* [[Outreach, recruiting, and community development|]]
+* [[Project milestones|]]
 
 ## Immediate tasks
 These tasks should be completed by the face-to-face (NEH-funded) meeting at Wheaton on December 5-7, 2012:
@@ -161,3 +167,4 @@ December 2011: Investigate Islandora...
 ## Calendar
 ## Project Updates
 ## Discussion Group
+***
