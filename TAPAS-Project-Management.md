@@ -16,7 +16,7 @@
 
 
 # Work Plan
-_The work plans on this page give an overview of the TAPAS development work. _
+_The work plans on this page give an overview of the TAPAS development work._
 
 More detailed work plans for specific areas:
 * [[Repository development|]]  
