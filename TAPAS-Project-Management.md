@@ -27,14 +27,14 @@ More detailed work plans for specific areas:
 * [[Outreach, recruiting, and community development|]]
 * [[Project milestones|]]
 
-## Immediate tasks
+### Immediate tasks
 These tasks should be completed by the face-to-face (NEH-funded) meeting at Wheaton on December 5-7, 2012:
 * Interface development for basic ingestion, management, and publication configuration: for review/testing at meeting
 * Full draft data specification for review: metadata to be gathered from users on file upload, what file formats we will support (images, stylesheets, XML, etc.), what features we intend to support in TAPAS 1.0. For the face-to-face meeting, create document that expresses/details all of these points/decisions
 * Draft documentation for test users for upload and publication process
 * Recruit designer, ideally to attend face-to-face meeting
 
-## Immediate followup tasks
+### Immediate followup tasks
 These tasks follow immediately after the November meeting, completed by (roughly) end of January 2013:
 * Final version of data specification
 * Profile of test data, rough version of a basic publication stylesheet
