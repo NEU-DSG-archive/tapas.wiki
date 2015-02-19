@@ -1,4 +1,4 @@
-[[https://github.com/NEU-DSG/tapas/wiki/TAPAS-Project-Management#work-plan|Work Plan]]  
+[[Work Plan|https://github.com/NEU-DSG/tapas/wiki/TAPAS-Project-Management#work-plan]]  
 ## Meetings
 ## Project Documents
 ## People
