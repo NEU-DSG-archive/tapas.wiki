@@ -6,19 +6,58 @@ Ensure the following services are running:
 3. mysqld
 4. redis-server
 
-Execute the following commands from your tapas_rails root directory, which is by default /home/vagrant/tapas_rails.  Note that 1 and 3 each require their own window to run in, and that in an environment where you might want to debug something this isn't bad. 
 
-1. ````rails server````
-2. ````rake jetty:start````
-3. ````QUEUE=* rake environment resque:work````
+## Running Rails 
 
-If the provisioning server did the right thing you should see the rails server starting text when you execute command 1, a notification that jetty is already running (or jetty starting) for command 2, and no output for command 3.  To test that tapas is running correctly hit localhost:8080.  You should see the TAPAS homepage.  To ensure that everything really is working, attempt to login as the admin user generated during site provisioning.
+Tapas_rails now runs off of [Phusion Passenger](https://www.phusionpassenger.com/).  This means that if httpd is running tapas_rails is running as well. 
+
+### Starting Jetty 
+
+However, tapas_rails does have two dependencies that you have to start manually, the jetty server and the resque workers queue.  
+
+**If you currently do not have a /home/vagrant/tapas_rails/jetty directory - execute the following commands:**
+``` sh
+~ $ cd tapas_rails
+~/tapas_rails $ rails g hydra:jetty 
+~/tapas_rails $ rake jetty:start
+```
+
+If you already have a /home/vagrant/tapas_rails/jetty directory, you may instead only execute (again from the tapas_rails directory) the `rake jetty:start` command.  
+
+### Starting Resque Workers
+
+To start your workers, run the following command from the tapas_rails directory in a new window.  If you have job related problems, note that errors encountered during job runs will be outputted to this window.
+
+`QUEUE=* rake environment resque:work`
+
+### Ensuring that tapas_rails works: 
 
 To check if jetty is working properly:
 
 1. Browse to localhost:8986/solr/.  You should see three cores running, called development, test, and drupal.
 2. Browse to localhost:8986/fedora/ and ensure you see something other than a blank page or an error message.
+3. Browse to rails_api.localhost:8080 - this should show you the default Welcome To Rails page. 
 
-To check if eXist is working properly: 
+## Running eXist 
 
-1. Browse to localhost:8848/exist/.  You should be redirected to the eXist main page. 
+### Verify eXist installation
+
+eXist configuration and installation is currently a two step process.  The first thing you should do is verify that the default eXist install that occurs as part of plattr being brought up works.  You can do this by navigating to `localhost:8848/exist/` and verifying that the eXist main page shows up, and that you can log in with the default administrator credentials.  
+
+### Install missing FunctX dependency 
+
+Next, as a temporary measure, you must manually enable the "FunctX library" package in eXist.  To do this, navigate to the eXist homepage (localhost:8848/exist/) and sign in as the administrator user with credentials 'admin' and 'dsgT@pas'.  Open the package manager window, and find the FunctX Library package (visible either in the 'all' or 'available' view) and click the install button that appears when you hover over it.  
+
+### Install the tapas-xq application 
+
+Next, you must install the tapas-xq package into eXist.  Follow the steps linked in [the tapas-xq readme](https://github.com/NEU-DSG/tapas-xq) to get the tapas-xq package running in eXist.  This is a very easy process.  
+
+### Verify eXist installation 
+
+To verify that this is working, navigate to the tapas_rails directory and run the following command: 
+
+`rspec spec/actions/exist` 
+
+If everything has happened as expected, these tests should all pass.  
+
+## Running Tapas 
