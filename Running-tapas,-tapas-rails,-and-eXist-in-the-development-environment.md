@@ -61,3 +61,15 @@ To verify that this is working, navigate to the tapas_rails directory and run th
 If everything has happened as expected, these tests should all pass.  
 
 ## Running Tapas 
+
+## Making rails_api.localhost and drupal.localhost accessible on your desktop 
+
+If you wish to access rails_api.localhost and drupal.localhost on your host machine (at of course whichever port these are accessible on), you will need to edit your /etc/hosts file to have the following line: 
+
+```
+# The rest of the /etc/hosts file 
+# .
+# .
+# . 
+127.0.0.1 rails_api.localhost drupal.localhost
+```
