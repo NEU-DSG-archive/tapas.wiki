@@ -73,3 +73,7 @@ If you wish to access rails_api.localhost and drupal.localhost on your host mach
 # . 
 127.0.0.1 rails_api.localhost drupal.localhost
 ```
+
+## Drupal Setup
+
+The first time you run 'vagrant up'  you'll need to do a little Drupal configuration. Make sure the Jquery Update module is enabled at /admin/modules. Then go to /admin/appearance and enable the Bootstrap Theme and then enable the Tapas theme and set it to the default. You'll also want to uncheck the box that says 'Use the administration theme when editing or creating content'
