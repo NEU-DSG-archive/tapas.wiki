@@ -44,10 +44,6 @@ To check if jetty is working properly:
 
 eXist configuration and installation is currently a two step process.  The first thing you should do is verify that the default eXist install that occurs as part of plattr being brought up works.  You can do this by navigating to `localhost:8848/exist/` and verifying that the eXist main page shows up, and that you can log in with the default administrator credentials.  
 
-### Install missing FunctX dependency 
-
-Next, as a temporary measure, you must manually enable the "FunctX library" package in eXist.  To do this, navigate to the eXist homepage (localhost:8848/exist/) and sign in as the administrator user with credentials 'admin' and 'dsgT@pas'.  Open the package manager window, and find the FunctX Library package (visible either in the 'all' or 'available' view) and click the install button that appears when you hover over it.  
-
 ### Install the tapas-xq application 
 
 Next, you must install the tapas-xq package into eXist.  Follow the steps linked in [the tapas-xq readme](https://github.com/NEU-DSG/tapas-xq) to get the tapas-xq package running in eXist.  This is a very easy process.  
